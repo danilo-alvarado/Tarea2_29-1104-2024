@@ -1,0 +1,87 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Tarea2.master.cs" Inherits="Tarea2_29_1104_2024.Tarea2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>Tarea 2 Programacion II</title>
+    <link rel="stylesheet" type="text/css" href="Styles.css" />
+    <asp:ContentPlaceHolder ID="cphHead" runat="server"></asp:ContentPlaceHolder>
+    <style>
+        .Menu-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            background-color: white;
+            padding: 10px;
+        }
+
+        .menu-button {
+            margin: 5px;
+            padding: 10px 20px;
+            background-color: #1d47ed;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+            .menu-button:hover {
+                background-color: #1536b7;
+            }
+
+        .main-content {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #1d47ed;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0e0e0;
+        }
+
+        h2 {
+            text-align: center;
+            background-color: #1d47ed;
+            padding: 50px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <h2>Ejercicios de Web Forms</h2>
+        <div class="Menu-container">
+            <asp:Menu ID="mnuPrincipal" runat="server" Orientation="Horizontal" StaticDisplayLevels="1">
+                <StaticMenuItemStyle CssClass="menu-button" />
+                <StaticHoverStyle CssClass="menu-button-hover" />
+                <Items>
+                    <asp:MenuItem Text="Inicio" NavigateUrl="~/Default.aspx" />
+                    <asp:MenuItem Text="Ejercicio 1" NavigateUrl="~/Ejercicio1_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 2" NavigateUrl="~/Ejercicio2_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 3" NavigateUrl="~/Ejercicio3_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 4" NavigateUrl="~/Ejercicio4_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 5" NavigateUrl="~/Ejercicio5_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 6" NavigateUrl="~/Ejercicio6_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Ejercicio 7" NavigateUrl="~/Ejercicio7_29-1104-2024.aspx" />
+                    <asp:MenuItem Text="Acerca de" NavigateUrl="~/AcercaDe_29-1104-2024.aspx" />
+                </Items>
+            </asp:Menu>
+        </div>
+        <div>
+            <asp:ContentPlaceHolder ID="cphPrincipal" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
